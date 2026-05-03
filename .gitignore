@@ -1,0 +1,24 @@
+# Logs (never commit local logs)
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# PowerShell module build artifacts
+*.psd1.bak
+output/
+artifacts/
+
+# Local notes / scratch
+NOTES.local.md
+scratch/
